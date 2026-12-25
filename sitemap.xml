@@ -3,56 +3,57 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
-    <loc>https://u200915986.github.io/docs/codes/</loc>
+    <loc>https://www.msdabc.com/docs/codes/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/docs/datesets/</loc>
+    <loc>https://www.msdabc.com/docs/datesets/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/docs/researchers/</loc>
+    <loc>https://www.msdabc.com/docs/researchers/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/docs/tools/</loc>
+    <loc>https://www.msdabc.com/docs/tools/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/docs/advanced/</loc>
+    <loc>https://www.msdabc.com/docs/advanced/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/docs/client/</loc>
+    <loc>https://www.msdabc.com/docs/client/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/menu/</loc>
+    <loc>https://www.msdabc.com/menu/</loc>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/categories/</loc>
+    <loc>https://www.msdabc.com/categories/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/docs/</loc>
+    <loc>https://www.msdabc.com/docs/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/</loc>
+    <loc>https://www.msdabc.com/</loc>
   </url>
   
   <url>
-    <loc>https://u200915986.github.io/tags/</loc>
+    <loc>https://www.msdabc.com/tags/</loc>
     <priority>0</priority>
   </url>
   
+  <url><loc>https://www.msdabc.com/archive.html</loc></url>
 </urlset>
